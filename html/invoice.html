@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Invoice</title>
+        <link rel="stylesheet" href="../css/invoice.css">
+    </head>
+
+    <body>
+
+        <div class="topbar">
+            <a href="./customerHome.html">Home</a>
+
+            <div class="right">
+                <span>Welcome <span id="username"></span></span>
+                <span class="logout" id="logout">Logout</span>
+            </div>
+        </div>
+
+        <div class="invoice-card">
+
+            <h2>INVOICE</h2>
+
+            <div class="section-title">Receiver Details</div>
+
+            <div class="row"><span class="label">Receiver Name:</span> <span id="rName"></span></div>
+            <div class="row"><span class="label">Receiver Address:</span> <span id="rAddress"></span></div>
+            <div class="row"><span class="label">Receiver Pin:</span> <span id="rPin"></span></div>
+            <div class="row"><span class="label">Receiver Mobile:</span> <span id="rMobile"></span></div>
+
+            <div class="section-title">Parcel Details</div>
+
+            <div class="row"><span class="label">Parcel Weight (g):</span> <span id="pWeight"></span></div>
+            <div class="row"><span class="label">Parcel Description:</span> <span id="pDesc"></span></div>
+            <div class="row"><span class="label">Delivery Type:</span> <span id="pDelivery"></span></div>
+            <div class="row"><span class="label">Packing Preference:</span> <span id="pPack"></span></div>
+            <div class="row"><span class="label">Pickup Time:</span> <span id="pPickup"></span></div>
+            <div class="row"><span class="label">Dropoff Time:</span> <span id="pDrop"></span></div>
+
+            <div class="section-title">Payment Details</div>
+
+            <div class="row"><span class="label">Service Cost:</span> ₹ <span id="pCost"></span></div>
+            <div class="row"><span class="label">Payment Time:</span> <span id="pPayTime"></span></div>
+            <div class="row"><span class="label">Booking ID:</span> <span id="pBookingId"></span></div>
+
+            <button class="print-btn" onclick="window.print()">Print Invoice</button>
+
+        </div>
+
+        <script src="../js/invoice.js"></script>
+
+    </body>
+</html>

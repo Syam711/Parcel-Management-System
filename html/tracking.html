@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Tracking</title>
+        <link rel="stylesheet" href="../css/tracking.css">
+    </head>
+
+    <body>
+
+        <div class="topbar">
+            <a href="" id="home">Home</a>
+
+            <div class="right">
+                <span>Welcome <span id="username"></span></span>
+                <span class="logout" id="logout">Logout</span>
+            </div>
+        </div>
+
+        <div class="card">
+
+            <h2>Track Your Package</h2>
+
+            <input type="text" id="bookingIdInput"
+                placeholder="Enter 12-digit Booking ID">
+
+            <button id="searchBtn">Search</button>
+
+            <div class="error" id="errorMsg"></div>
+
+            <div class="result" id="resultBox" style="display:none;">
+                <p><strong>Customer ID:</strong> <span id="resCustomer"></span></p>
+                <p><strong>Receiver:</strong> <span id="resReceiver"></span></p>
+                <p><strong>Status:</strong> <span id="resStatus"></span></p>
+                <p><strong>Pickup Time:</strong> <span id="resPickup"></span></p>
+                <p><strong>Dropoff Time:</strong> <span id="resDrop"></span></p>
+
+                <div id="officerControls" style="display:none; margin-top:15px;">
+                    <label>Update Status</label>
+                    <select id="statusSelect">
+                        <option value="">Select</option>
+                        <option value="Picked Up">Picked Up</option>
+                        <option value="In Transit">In Transit</option>
+                        <option value="Delivered">Delivered</option>
+                        <option value="Returned">Returned</option>
+                    </select>
+
+                    <button id="updateBtn">Save Status</button>
+                </div>
+            </div>
+
+        </div>
+
+        <script src="../js/tracking.js"></script>
+
+    </body>
+</html>

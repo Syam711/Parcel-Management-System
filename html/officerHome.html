@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home</title>
+    <link rel="stylesheet" href="../css/customerHome.css">
+</head>
+
+<body>
+
+    <nav>
+        <a href="" id="home">Home</a>
+        <a href="./tracking.html">Tracking</a>
+        <a href="./deliveryStatus.html">Delivery Status</a>
+        <a href="./pickupScheduling.html">Picup Scheduling</a>
+        <a href="./history.html">Previous Booking</a>
+        <a href="#" id="logout">Logout</a>
+    </nav>
+    <div class="welcome">
+        Welcome <span id="username"></span>
+    </div>
+
+    <div class="dashboard">
+
+        <h2>Shipped Packages</h2>
+
+        <div style="margin-bottom:20px;">
+            <input type="text" id="searchInput"
+                placeholder="Enter Customer ID or Booking ID">
+
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <div id="searchResult" style="margin-bottom:20px; color:blue;"></div>
+
+        <table border="1" width="100%" cellpadding="8" id="bookingTable">
+            <thead>
+                <tr>
+                    <th>Customer ID</th>
+                    <th>Booking ID</th>
+                    <th>Booking Date</th>
+                    <th>Receiver</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody id="bookingBody">
+            </tbody>
+        </table>
+
+    </div>
+
+    <script src="../js/customerHome.js" type="module"></script>
+    <script type="module" src="../js/officerHome.js"></script>
+
+</body>
+</html>

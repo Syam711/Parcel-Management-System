@@ -1,0 +1,87 @@
+body{
+    margin:0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background:rgb(245, 247, 250);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+main{
+    text-align:center;
+    width:300px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+.role-select{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    font-size:14px;
+}
+
+label{
+    font-size:14px;
+    color:#333;
+}
+
+input[type="text"],
+input[type="password"]{
+    border:none;
+    border-bottom:1px solid #aaa;
+    padding:8px 5px;
+    font-size:14px;
+    background:transparent;
+    outline:none;
+    transition:0.3s;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus{
+    border-bottom:1px solid #2c3e50;
+}
+
+button{
+    padding:8px;
+    background:#2c3e50;
+    color:white;
+    border:none;
+    cursor:pointer;
+    font-size:14px;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#1a252f;
+}
+
+.message{
+    font-size:13px;
+    min-height:16px;
+}
+
+p{
+    font-size:13px;
+    margin-top:15px;
+}
+
+a{
+    text-decoration:none;
+    color:#2c3e50;
+    font-weight:bold;
+}
+
+a:hover{
+    text-decoration:underline;
+}
+
+h1{
+    font-weight:400;
+    margin-bottom:25px;
+}

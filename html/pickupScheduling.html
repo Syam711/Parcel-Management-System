@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pickup Scheduling</title>
+    <link rel="stylesheet" href="../css/tracking.css">
+</head>
+
+<body>
+
+    <div class="topbar">
+        <a href="" id="home">Home</a>
+
+        <div class="right">
+            <span>Welcome <span id="username"></span></span>
+            <span class="logout" id="logout">Logout</span>
+        </div>
+    </div>
+
+    <div class="card">
+
+        <h2>Schedule Pickup</h2>
+
+        <input type="text" id="bookingIdInput"
+            placeholder="Enter 12-digit Booking ID">
+
+        <button id="searchBtn">Search</button>
+
+        <div class="error" id="errorMsg"></div>
+
+        <div class="info" id="bookingInfo" style="display:none;">
+
+            <p><strong>Customer ID:</strong>
+                <span id="custId"></span></p>
+
+            <p><strong>Receiver:</strong>
+                <span id="receiver"></span></p>
+
+            <p><strong>Current Status:</strong>
+                <span id="currentStatus"></span></p>
+
+            <label>Pickup Date & Time</label>
+            <input type="datetime-local" id="pickupTimeInput">
+
+            <button id="saveBtn">Save Pickup Time</button>
+
+        </div>
+
+    </div>
+
+    <script src="../js/pickupScheduling.js"></script>
+
+</body>
+</html>
